@@ -1,0 +1,5 @@
+
+To identify the pipeline bottleneck, consecutive transitions were first extracted for each question. Then, the stage with the largest latency was selected as the bottleneck of that specific question.
+Based on this analysis, the most frequent internal bottleneck is the stage "reply_to_publisher_review", which is the largest time-consuming stage in approximately 76.3% of questions.
+In terms of mean stage latency, the stage "reply_to_publisher_review" has the highest average latency at 117.4 hours.
+Therefore, at the pipeline level, the most important focus for latency reduction should be the stage that appears frequently as the main bottleneck and also has high mean/median latency.

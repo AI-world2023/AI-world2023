@@ -1,0 +1,15 @@
+{
+  "n_questions": 295,
+  "n_approved_questions": 295,
+  "n_user_seen_questions": 266,
+  "delay_rate_over_48h_to_approve": 0.7627118644067796,
+  "delay_rate_over_48h_to_user_seen": 0.752542372881356,
+  "avg_latency_to_first_open_h": 57.74368549905839,
+  "avg_latency_to_reply_h": 64.52648587570621,
+  "avg_latency_reply_to_publisher_review_h": 107.00713879408418,
+  "avg_latency_publisher_review_to_decision_h": 3.208890784982935,
+  "avg_latency_reply_to_approve_h": 114.9916139359699,
+  "avg_latency_to_approve_h": 179.51809981167608,
+  "avg_latency_to_user_seen_h": 257.59490914786966,
+  "rejection_rate": 0.023728813559322035
+}

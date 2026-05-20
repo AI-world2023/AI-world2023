@@ -1,0 +1,6 @@
+﻿stage,n_questions_as_main_bottleneck,share_as_main_bottleneck
+reply_to_publisher_review,225,0.7627118644067796
+question_to_first_open,61,0.20677966101694914
+open_to_open_before_reply,7,0.023728813559322035
+reject_to_next_reply,1,0.003389830508474576
+responder_open_to_first_reply,1,0.003389830508474576
